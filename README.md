@@ -1,5 +1,8 @@
 # Anime Adventure Macro (AA-Macro)
-✨ Features
+
+
+
+# ✨ Features
 
 Map Recognition
 
@@ -19,7 +22,10 @@ Unit Upgrade Planner: Allows custom step-by-step upgrading (e.g., Place unit 2 f
 
 Discord Webhooks: Sends stage results, runtime, and a screenshot directly to your Discord server.
 
-🚀 How to Use (For EXE Users)
+
+
+# 🚀 How to Use (For EXE Users)
+
 1. System Requirements
 Windows 10 or Windows 11 (64-bit).
 
