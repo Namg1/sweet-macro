@@ -24,20 +24,19 @@ Discord Webhooks
 
 # 🚀 How to Use (For EXE Users)
 
-1. System Requirements
+System Requirements
   Windows 10 or Windows 11 (64-bit).
 
   Roblox Player (The version downloaded from roblox.com. The Microsoft Store version is not supported).
 
-
-2. Installation & Launch
+Installation & Launch
   Download the latest .zip or .exe from the Releases tab.
   
   Extract the folder to a safe location (e.g., D:\AA-Macro). Do not run it directly from inside the zip file.
   
   Double-click AA-Macro.exe to launch.
 
-3. Setting Up the Macro
+Setting Up the Macro
   Open Roblox and join Anime Adventure.
   
   Open the Macro app. Press F1
@@ -55,7 +54,7 @@ Discord Webhooks
   Discord: (Optional) Paste your Webhook URL to receive updates and screenshots.
 
 
-4. Hotkeys
+Hotkeys
   F1: Dock/Fit Roblox window.
   
   F2: Start Macro.
