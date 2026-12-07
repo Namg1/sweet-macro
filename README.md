@@ -12,15 +12,13 @@ Advanced Unit Placement:
 
 Supports Lines, Spiral, and 3x3 Grid patterns.
 
-Hill Unit: Automatically detects green high-ground surfaces to place hill units.
-
-Ability Unit: Automatically clicks the Auto-Skill button when units named ability reach MAX level.
+Hill, Ability Unit
 
 Vote Cards: Reads the vote screen, evaluates buffs/debuffs based on priority, and automatically picks the best card.
 
-Unit Upgrade Planner: Allows custom step-by-step upgrading (e.g., Place unit 2 from slot 1, upgrade it to level 5, then move to slot 2).
+Unit Upgrade Planner: Allows custom step-by-step upgrading
 
-Discord Webhooks: Sends stage results, runtime, and a screenshot directly to your Discord server.
+Discord Webhooks
 
 
 
