@@ -25,41 +25,41 @@ Discord Webhooks
 # 🚀 How to Use (For EXE Users)
 
 1. System Requirements
-Windows 10 or Windows 11 (64-bit).
+  Windows 10 or Windows 11 (64-bit).
 
-Roblox Player (The version downloaded from roblox.com. The Microsoft Store version is not supported).
+  Roblox Player (The version downloaded from roblox.com. The Microsoft Store version is not supported).
 
 
 2. Installation & Launch
-Download the latest .zip or .exe from the Releases tab.
-
-Extract the folder to a safe location (e.g., D:\AA-Macro). Do not run it directly from inside the zip file.
-
-Double-click AA-Macro.exe to launch.
+  Download the latest .zip or .exe from the Releases tab.
+  
+  Extract the folder to a safe location (e.g., D:\AA-Macro). Do not run it directly from inside the zip file.
+  
+  Double-click AA-Macro.exe to launch.
 
 3. Setting Up the Macro
-Open Roblox and join Anime Adventure.
-
-Open the Macro app. Press F1
-
-Configure the Tabs:
-
-Game: Choose your Mode (Story, Infinite, Event, Misty), Match Mode (Solo/Matchmaking), and select your Map.
-
-Units: Enable the slots you want to use.
-
-Tip: If you have a unit that needs to stand on high ground, type **hill** in the name box. If a unit needs its active skill clicked, type **ability**.
-
-Set the placement count and priority (1 = upgraded first).
-
-Discord: (Optional) Paste your Webhook URL to receive updates and screenshots.
+  Open Roblox and join Anime Adventure.
+  
+  Open the Macro app. Press F1
+  
+  Configure the Tabs:
+  
+  Game: Choose your Mode (Story, Infinite, Event, Misty), Match Mode (Solo/Matchmaking), and select your Map.
+  
+  Units: Enable the slots you want to use.
+  
+  Tip: If you have a unit that needs to stand on high ground, type **hill** in the name box. If a unit needs its active skill clicked, type **ability**.
+  
+  Set the placement count and priority (1 = upgraded first).
+  
+  Discord: (Optional) Paste your Webhook URL to receive updates and screenshots.
 
 
 4. Hotkeys
-F1: Dock/Fit Roblox window.
-
-F2: Start Macro.
-
-F3: Pause / Resume.
-
-F4: Emergency Stop (Immediately releases all keys and stops the script).
+  F1: Dock/Fit Roblox window.
+  
+  F2: Start Macro.
+  
+  F3: Pause / Resume.
+  
+  F4: Emergency Stop.
