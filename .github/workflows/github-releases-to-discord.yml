@@ -14,7 +14,7 @@ jobs:
           webhook_url: ${{ secrets.WEBHOOK_URL }}
           color: "2105893"
           username: "Release Changelog"
-          avatar_url: "https://cdn.discordapp.com/avatars/487431320314576937/bd64361e4ba6313d561d54e78c9e7171.png"
+          avatar_url: "https://cdn.discordapp.com/attachments/1579534218483208292/1579754369338052629/candy.png?ex=6b18fc68&is=6b17aae8&hm=162ed011218c9fdc5f3ba8b7c4174c6e0610f1f3f4362ec6c7f80e78f916aa91"
           content: "||@everyone||"
           footer_title: "Changelog"
           reduce_headings: true
