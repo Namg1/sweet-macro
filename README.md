@@ -1,64 +1,43 @@
 # Anime Adventure Macro (AA-Macro)
 
 
-
-# ✨ Features
-
-Map Recognition
-
-Auto-Captcha Solver
-
-Advanced Unit Placement:
-
-Supports Lines, Spiral, and 3x3 Grid patterns.
-
-Hill, Ability Unit
-
-Vote Cards: Reads the vote screen, evaluates buffs/debuffs based on priority, and automatically picks the best card.
-
-Unit Upgrade Planner: Allows custom step-by-step upgrading
-
-Discord Webhooks
-
-
-
 # 🚀 How to Use (For EXE Users)
 
-System Requirements
-  Windows 10 or Windows 11 (64-bit).
+## System Requirements
+- Windows 10 or Windows 11 (64-bit).
 
-  Roblox Player (The version downloaded from roblox.com. The Microsoft Store version is not supported).
+- Roblox Player (The version downloaded from roblox.com. The Microsoft Store version is not supported).
 
-Installation & Launch
-  Download the latest .zip or .exe from the Releases tab.
+## Installation & Launch
+- Download the latest .zip or .exe from the Releases tab.
   
-  Extract the folder to a safe location (e.g., D:\AA-Macro). Do not run it directly from inside the zip file.
+- Extract the folder to a safe location (e.g., D:\AA-Macro). Do not run it directly from inside the zip file.
   
-  Double-click AA-Macro.exe to launch.
+- Double-click AA-Macro.exe to launch.
 
-Setting Up the Macro
-  Open Roblox and join Anime Adventure.
+## Setting Up the Macro
+- Open Roblox and join Anime Adventure.
   
-  Open the Macro app. Press F1
+- Open the Macro app. Press F1
   
-  Configure the Tabs:
+## Configure the Tabs:
   
-  Game: Choose your Mode (Story, Infinite, Event, Misty), Match Mode (Solo/Matchmaking), and select your Map.
+- Game: Choose your Mode (Story, Infinite, Event, Misty), Match Mode (Solo/Matchmaking), and select your Map.
   
-  Units: Enable the slots you want to use.
+- Units: Enable the slots you want to use.
   
-  Tip: If you have a unit that needs to stand on high ground, type **hill** in the name box. If a unit needs its active skill clicked, type **ability**.
+- Tip: If you have a unit that needs to stand on high ground, type **hill** in the name box. If a unit needs its active skill clicked, type **ability**.
   
-  Set the placement count and priority (1 = upgraded first).
+- Set the placement count and priority (1 = upgraded first).
   
-  Discord: (Optional) Paste your Webhook URL to receive updates and screenshots.
+- Discord: (Optional) Paste your Webhook URL to receive updates and screenshots.
 
 
-Hotkeys
-  F1: Dock/Fit Roblox window.
+## Hotkeys
+- F1: Dock/Fit Roblox window.
   
-  F2: Start Macro.
+- F2: Start Macro.
   
-  F3: Pause / Resume.
+- F3: Pause / Resume.
   
-  F4: Emergency Stop.
+- F4: Emergency Stop.
