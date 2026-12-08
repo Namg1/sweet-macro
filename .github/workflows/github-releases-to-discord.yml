@@ -1,6 +1,6 @@
 on:
   release:
-    types: [published]
+    types: [published, edited]
 
 jobs:
   github-releases-to-discord:
@@ -15,6 +15,6 @@ jobs:
           color: "2105893"
           username: "Changelog"
           avatar_url: "https://cdn.discordapp.com/attachments/1579534218483208292/1579754369338052629/candy.png?ex=6b18fc68&is=6b17aae8&hm=162ed011218c9fdc5f3ba8b7c4174c6e0610f1f3f4362ec6c7f80e78f916aa91"
-          content: "||@1579756480905740298||"
+          content: "<@&1579756480905740298>"
           footer_title: "Changelog"
           reduce_headings: true
